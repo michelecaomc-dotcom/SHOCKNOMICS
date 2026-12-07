@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scouting Serie A + B 2026 — Chi è cresciuto davvero | Shocknomics</title>
+<meta name="description" content="922 giocatori, 4 stagioni, percentili per ruolo: la classifica del miglioramento in Serie A e Serie B. John Yeboah primo a +50,1. Sintesi in italiano e inglese, PDF e Excel.">
+<link rel="canonical" href="https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Scouting Serie A + B 2026 — Chi è cresciuto davvero">
+<meta property="og:description" content="922 giocatori, quattro stagioni, un solo criterio: il miglioramento misurato sui parametri di ruolo in percentili. Yeboah +50,1, davanti a Ghedjemis e Stanković.">
+<meta property="og:url" content="https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/">
+<meta property="og:image" content="https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/img/top20_it.png">
+<meta property="og:site_name" content="Shocknomics">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Scouting Serie A + B 2026 — Chi è cresciuto davvero">
+<meta name="twitter:description" content="922 giocatori, 4 stagioni, percentili per ruolo. La classifica del miglioramento in Serie A e B: Yeboah +50,1.">
+<meta name="twitter:image" content="https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/img/top20_it.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Scouting Serie A + B 2026 — Chi è cresciuto davvero",
+ "alternativeHeadline": "Serie A + B Scouting 2026 — Who really improved",
+ "description": "922 players, four seasons, role-specific percentiles: the improvement ranking across Serie A and Serie B, with the full PDF report and Excel workbook.",
+ "datePublished": "2026-12-07",
+ "dateModified": "2026-12-07",
+ "inLanguage": ["it", "en"],
+ "author": {"@type": "Organization", "name": "Shocknomics", "url": "https://michelecaomc-dotcom.github.io/SHOCKNOMICS/"},
+ "publisher": {"@type": "Organization", "name": "Shocknomics", "logo": {"@type": "ImageObject", "url": "https://michelecaomc-dotcom.github.io/SHOCKNOMICS/assets/logo.jpg"}},
+ "image": "https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/img/top20_it.png",
+ "mainEntityOfPage": "https://michelecaomc-dotcom.github.io/SHOCKNOMICS/scouting-serie-ab-2026/",
+ "about": {"@type": "Thing", "name": "Player scouting in Serie A and Serie B"},
+ "isPartOf": {"@type": "WebSite", "name": "Shocknomics", "url": "https://michelecaomc-dotcom.github.io/SHOCKNOMICS/"}
+}
+</script>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#fff; --ink:#1a2332; --muted:#5b6b7e;
+    --accent:#2456a6; --accent2:#1d3d75; --line:#e3e7ee;
+    --sport:#1e8e4d; --navy:#0b1f3a;
+    --gk:#e3a008; --def:#2e86ab; --mid:#59a14f; --fwd:#e15759;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:var(--accent)}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+  .lang-block{display:none}
+  .lang-block.active{display:block}
+
+  /* hero */
+  .hero{background:radial-gradient(900px 380px at 15% -10%,rgba(30,142,77,.38),transparent 60%),linear-gradient(135deg,#0b1f3a 0%,#14355f 55%,#1d4a7a 100%);color:#fff;padding:0 0 52px;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;border:60px solid rgba(255,255,255,.04)}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:18px 0 10px;border-bottom:1px solid rgba(255,255,255,.14);position:relative;z-index:2}
+  .brandlink{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.2px;font-size:1.02rem}
+  .brandlink img{width:34px;height:34px;border-radius:50%;border:2px solid rgba(255,255,255,.85);background:#12122b}
+  .brandlink small{display:block;font-size:.66rem;font-weight:600;opacity:.72;letter-spacing:1.4px;text-transform:uppercase}
+  .langs{display:flex;gap:6px}
+  .lang-btn{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:999px;padding:5px 15px;font-size:.8rem;font-weight:800;cursor:pointer;letter-spacing:.6px}
+  .lang-btn.active{background:#fff;color:var(--accent2);border-color:#fff}
+  .hero-inner{padding-top:40px;position:relative;z-index:2;max-width:880px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;background:rgba(30,142,77,.28);border:1px solid rgba(120,220,160,.45);color:#c9f5da;border-radius:999px;padding:5px 14px;font-size:.74rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+  .hero h1{font-size:clamp(2rem,5vw,3.15rem);line-height:1.08;letter-spacing:-1.1px;margin:16px 0 12px;font-weight:800}
+  .hero h1 span{display:block;color:#8fe0ad;font-weight:700}
+  .hero .lede{font-size:1.06rem;color:#d9e4f2;max-width:730px}
+  .hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:10px;padding:11px 20px;font-weight:800;font-size:.92rem;text-decoration:none;border:1px solid transparent;transition:filter .15s,background .15s}
+  .btn:hover{filter:brightness(1.08)}
+  .btn-primary{background:#fff;color:var(--accent2)}
+  .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45)}
+  .btn-green{background:var(--sport);color:#fff}
+  .btn-blue{background:var(--accent);color:#fff}
+
+  /* content */
+  main{padding:0 0 20px}
+  section{padding:34px 0 6px}
+  .eyebrow{font-size:.72rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--sport);margin-bottom:6px}
+  h2{font-size:clamp(1.35rem,2.6vw,1.75rem);letter-spacing:-.4px;line-height:1.2;margin-bottom:14px}
+  h3{font-size:1.05rem;letter-spacing:-.2px;margin:22px 0 10px}
+  p{margin-bottom:12px}
+  .lead{font-size:1.06rem}
+  .muted{color:var(--muted)}
+  .small{font-size:.84rem}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 1px 3px rgba(20,35,60,.05)}
+
+  /* kpis */
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:6px 0 8px}
+  .kpi{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .kpi b{display:block;font-size:1.5rem;line-height:1.1;color:var(--accent2);letter-spacing:-.5px}
+  .kpi span{font-size:.74rem;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);font-weight:700}
+
+  /* callouts */
+  .callout{background:#eef8f1;border:1px solid #c8e8d3;border-left:5px solid var(--sport);border-radius:10px;padding:14px 18px;margin:16px 0}
+  .callout b{color:#146536}
+  .bullets{list-style:none;margin:4px 0 0}
+  .bullets li{position:relative;padding-left:24px;margin-bottom:9px}
+  .bullets li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--sport)}
+
+  /* tables */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:.88rem;min-width:620px}
+  th{background:var(--navy);color:#fff;text-align:left;font-size:.72rem;letter-spacing:.8px;text-transform:uppercase;padding:10px 12px;font-weight:800;white-space:nowrap}
+  td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:middle}
+  tbody tr:nth-child(even){background:#f8fafc}
+  tbody tr:hover{background:#eef4ff}
+  .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .pos{font-weight:800;color:var(--accent2);font-variant-numeric:tabular-nums}
+  .delta{font-weight:800;color:#0f7a3d;white-space:nowrap}
+  .neg{font-weight:800;color:#b3261e;white-space:nowrap}
+  .pill{display:inline-block;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:999px;background:#eef2f8;color:#41536b;letter-spacing:.4px}
+  .pill.a{background:#e8f0ff;color:#2456a6}
+  .pill.b{background:#e9f7ee;color:#146536}
+  .caption{font-size:.8rem;color:var(--muted);margin-top:8px}
+  .chart-card{margin-top:16px;padding:14px}
+  .chart-card img{width:100%;height:auto;display:block;border-radius:6px}
+
+  /* role cards */
+  .role-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+  .role-card{background:#fff;border:1px solid var(--line);border-top:5px solid var(--def);border-radius:12px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:2px}
+  .role-card.gk{border-top-color:var(--gk)} .role-card.def{border-top-color:var(--def)}
+  .role-card.mid{border-top-color:var(--mid)} .role-card.fwd{border-top-color:var(--fwd)}
+  .role-name{font-size:.72rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+  .role-player{font-size:1.04rem;font-weight:800;letter-spacing:-.2px;margin-top:2px}
+  .role-meta{font-size:.78rem;color:var(--muted);line-height:1.4;margin-bottom:6px}
+  .role-delta{font-size:1.9rem;font-weight:800;line-height:1;letter-spacing:-1px;color:#0f7a3d;margin-top:auto}
+  .role-foot{font-size:.72rem;color:var(--muted);margin-top:4px}
+
+  /* method */
+  .method{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:6px}
+  .method .card{padding:16px 18px}
+  .method h3{margin:0 0 4px;font-size:.95rem;color:var(--accent2)}
+  .method p{margin:0;font-size:.88rem;color:#3d4a5c}
+
+  /* download */
+  .download{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+  .dl-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .dl-card .fmt{font-size:.7rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--sport)}
+  .dl-card h3{margin:0;font-size:1.05rem}
+  .dl-card p{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+  .dl-card .btn{margin-top:auto;align-self:flex-start}
+
+  /* footer */
+  footer{background:#132340;color:#c6d2e6;padding:30px 0;margin-top:38px;font-size:.84rem}
+  footer a{color:#7ec3f0;font-weight:600}
+  footer .fine{max-width:820px;opacity:.75;font-size:.78rem;margin-top:8px}
+  footer .row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
+
+  @media(max-width:860px){
+    .kpis{grid-template-columns:repeat(2,1fr)}
+    .role-grid{grid-template-columns:repeat(2,1fr)}
+    .method,.download{grid-template-columns:1fr}
+  }
+  @media(max-width:520px){
+    .hero{padding-bottom:38px}
+    .kpis{grid-template-columns:1fr 1fr}
+    .role-grid{grid-template-columns:1fr}
+    section{padding:26px 0 4px}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brandlink" href="../">
+        <img src="../assets/logo.jpg" alt="Shocknomics">
+        <span>⚡ Shocknomics<small>Sport analytics</small></span>
+      </a>
+      <div class="langs" role="group" aria-label="Lingua / Language">
+        <button class="lang-btn active" data-lang="it" type="button">IT</button>
+        <button class="lang-btn" data-lang="en" type="button">EN</button>
+      </div>
+    </div>
+
+    <div class="hero-inner lang-block active" data-lang="it">
+      <span class="kicker">⚽ Sport analytics · 7 dicembre 2026</span>
+      <h1>Scouting Serie A + B 2026<span>Chi è cresciuto davvero</span></h1>
+      <p class="lede">922 giocatori, quattro stagioni, un solo criterio: il miglioramento misurato sui parametri di ruolo, in percentili. Senza prezzo, senza blasone. La classifica completa, i vincitori di ruolo e i cali più marcati.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#sintesi-it">Leggi la sintesi</a>
+        <a class="btn btn-ghost" href="../pdfs/2026-12-07_scouting-serie-ab-2026.pdf">⬇ Scarica il PDF (2,4 MB)</a>
+      </div>
+    </div>
+
+    <div class="hero-inner lang-block" data-lang="en">
+      <span class="kicker">⚽ Sports analytics · 7 December 2026</span>
+      <h1>Serie A + B Scouting 2026<span>Who really improved</span></h1>
+      <p class="lede">922 players, four seasons, one criterion: improvement measured on role-specific parameters, in percentiles. No price, no reputation. The full ranking, the role winners and the sharpest declines.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#sintesi-en">Read the summary</a>
+        <a class="btn btn-ghost" href="../pdfs/2026-12-07_scouting-serie-ab-2026.pdf">⬇ Download the PDF (2.4 MB)</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ============================ ITALIANO ============================ -->
+  <div class="lang-block active" data-lang="it">
+
+    <section>
+      <div class="kpis">
+        <div class="kpi"><b>922</b><span>giocatori analizzati</span></div>
+        <div class="kpi"><b>40</b><span>club rappresentati</span></div>
+        <div class="kpi"><b>586</b><span>classificati sul Δ</span></div>
+        <div class="kpi"><b>4</b><span>stagioni (22/23–25/26)</span></div>
+      </div>
+    </section>
+
+    <section id="sintesi-it">
+      <div class="eyebrow">Il risultato</div>
+      <h2>In sintesi</h2>
+      <p class="lead">Il giocatore che è migliorato di più, misurato <b>solo</b> sui parametri di scouting normalizzati per ruolo, è <b>John Yeboah</b>: attaccante, 26 anni, Venezia in Serie B. Nel 2024/25, in Serie A, il suo composite percentile era 38,1; nel 2025/26 è salito a 88,2, con un guadagno di <b>+50,1 punti percentile</b> rispetto agli attaccanti della propria lega. Non è un caso isolato: nella top 20 ci sono 10 giocatori di Serie B e la mediana del valore di mercato dei primi 20 è 5,5 milioni.</p>
+      <p>La classifica non usa il prezzo né la fama: il valore di mercato e l'età servono a capire <i>quanto costa</i> quel miglioramento e <i>quando</i> è arrivato. I club di Serie B non sono penalizzati, perché ogni giocatore è confrontato con i pari ruolo della propria lega; per evitare l'effetto «cambio di categoria» la graduatoria è verificata anche su una seconda scala, che mette insieme Serie A e Serie B.</p>
+
+      <div class="callout"><b>Tutti e quattro i vincitori di ruolo vengono dalla Serie B; tre sono del Venezia.</b> Yeboah (attaccanti), Doumbia (centrocampisti) e Stanković (portieri) giocano in laguna, Wiśniewski (difensori) a La Spezia.</div>
+
+      <h3>Le quattro cose da sapere</h3>
+      <ul class="bullets">
+        <li><b>Il miglioramento non segue il blasone.</b> Nella top 20 ci sono 10 giocatori di Serie B su 20; nella top 50 sono 28. Il primo classificato gioca in Serie B.</li>
+        <li><b>È un fenomeno di sostanza, non di età.</b> L'età mediana dei primi 20 è 26 anni: convivono ventenni esplosi (Esposito, Yıldız, Berti) e giocatori nella piena maturità (Joronen 33, Pedro 39).</li>
+        <li><b>Il costo non spiega il salto.</b> La mediana del valore dei primi 20 è 5,5 milioni contro 2,2 dell'intero universo: si migliora anche con poco. Yıldız (75 milioni) è l'eccezione, non la regola.</li>
+        <li><b>Il modello non nasconde i cali.</b> 115 giocatori perdono più di 10 punti percentile e 26 più di 20: la classifica dei peggioramenti è nel report.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="eyebrow">La classifica</div>
+      <h2>La top 10</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Giocatore</th><th>Ruolo</th><th>Club</th><th>Lega</th><th class="num">Età</th><th class="num">Valore</th><th class="num">Δ percentile</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="pos">1</td><td><b>John Yeboah</b></td><td>Attaccante</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">26</td><td class="num">5,5 mln €</td><td class="num delta">+50,1</td></tr>
+            <tr><td class="pos">2</td><td><b>Farès Ghedjemis</b></td><td>Attaccante</td><td>Frosinone</td><td><span class="pill b">B</span></td><td class="num">24</td><td class="num">12,0 mln €</td><td class="num delta">+37,9</td></tr>
+            <tr><td class="pos">3</td><td><b>Filip Stanković</b></td><td>Portiere</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">24</td><td class="num">8,0 mln €</td><td class="num delta">+36,2</td></tr>
+            <tr><td class="pos">4</td><td><b>Issa Doumbia</b></td><td>Centrocampista</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">23</td><td class="num">20,0 mln €</td><td class="num delta">+34,9</td></tr>
+            <tr><td class="pos">5</td><td><b>Jesse Joronen</b></td><td>Portiere</td><td>Palermo</td><td><span class="pill b">B</span></td><td class="num">33</td><td class="num">500 mila €</td><td class="num delta">+33,0</td></tr>
+            <tr><td class="pos">6</td><td><b>Nicolò Zaniolo</b></td><td>Attaccante</td><td>Udinese</td><td><span class="pill a">A</span></td><td class="num">27</td><td class="num">15,0 mln €</td><td class="num delta">+30,2</td></tr>
+            <tr><td class="pos">7</td><td><b>Francesco Pio Esposito</b></td><td>Attaccante</td><td>Internazionale</td><td><span class="pill a">A</span></td><td class="num">21</td><td class="num">50,0 mln €</td><td class="num delta">+29,2</td></tr>
+            <tr><td class="pos">8</td><td><b>Kenan Yıldız</b></td><td>Attaccante</td><td>Juventus</td><td><span class="pill a">A</span></td><td class="num">21</td><td class="num">75,0 mln €</td><td class="num delta">+28,2</td></tr>
+            <tr><td class="pos">9</td><td><b>Przemysław Wiśniewski</b></td><td>Difensore</td><td>Spezia</td><td><span class="pill b">B</span></td><td class="num">28</td><td class="num">2,5 mln €</td><td class="num delta">+27,4</td></tr>
+            <tr><td class="pos">10</td><td><b>Marvin Çuni</b></td><td>Attaccante</td><td>Bari</td><td><span class="pill b">B</span></td><td class="num">25</td><td class="num">500 mila €</td><td class="num delta">+27,4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">Δ = variazione del composite percentile tra la media delle prime due e delle ultime due stagioni valide. Lega: A = Serie A, B = Serie B. Valore di mercato al 2026/27.</p>
+      <div class="card chart-card">
+        <img src="img/top20_it.png" alt="Grafico dei 20 giocatori che sono migliorati di più in Serie A e Serie B" loading="lazy">
+      </div>
+      <p class="caption">I 20 miglioramenti più ampi dell'universo Serie A + B, colorati per ruolo.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">Ruolo per ruolo</div>
+      <h2>I vincitori di ruolo</h2>
+      <div class="role-grid">
+        <div class="role-card fwd">
+          <span class="role-name">Attaccanti</span>
+          <div class="role-player">John Yeboah</div>
+          <div class="role-meta">Venezia · Serie B · 26 anni · 5,5 mln €</div>
+          <div class="role-delta">+50,1</div>
+          <div class="role-foot">1° assoluto · 1° su 223 attaccanti</div>
+        </div>
+        <div class="role-card mid">
+          <span class="role-name">Centrocampisti</span>
+          <div class="role-player">Issa Doumbia</div>
+          <div class="role-meta">Venezia · Serie B · 23 anni · 20,0 mln €</div>
+          <div class="role-delta">+34,9</div>
+          <div class="role-foot">4° assoluto · 1° su 309 centrocampisti</div>
+        </div>
+        <div class="role-card gk">
+          <span class="role-name">Portieri</span>
+          <div class="role-player">Filip Stanković</div>
+          <div class="role-meta">Venezia · Serie B · 24 anni · 8,0 mln €</div>
+          <div class="role-delta">+36,2</div>
+          <div class="role-foot">3° assoluto · 1° su 64 portieri</div>
+        </div>
+        <div class="role-card def">
+          <span class="role-name">Difensori</span>
+          <div class="role-player">Przemysław Wiśniewski</div>
+          <div class="role-meta">Spezia · Serie B · 28 anni · 2,5 mln €</div>
+          <div class="role-delta">+27,4</div>
+          <div class="role-foot">9° assoluto · 1° su 326 difensori</div>
+        </div>
+      </div>
+      <p class="caption">Il miglioramento è calcolato dentro il ruolo e dentro la lega: ogni giocatore è confrontato con i propri pari.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">L'altra faccia</div>
+      <h2>Il rovescio della medaglia</h2>
+      <p>Il percentile è una posizione, non un voto assoluto: chi scende non è necessariamente peggiorato, ma è stato superato dai pari. I cali più marcati riguardano portieri di squadre in difficoltà, un ruolo dove poche metriche pesano molto e un'annata storta si vede tutta. È il motivo per cui il report guarda la traiettoria su più stagioni, non un singolo campione.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Giocatore</th><th>Ruolo</th><th>Club</th><th>Lega</th><th class="num">Età</th><th class="num">Valore</th><th class="num">Δ percentile</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="pos">1</td><td><b>Marco Bleve</b></td><td>Portiere</td><td>Carrarese</td><td><span class="pill b">B</span></td><td class="num">31</td><td class="num">300 mila €</td><td class="num neg">−45,4</td></tr>
+            <tr><td class="pos">2</td><td><b>Francesco Bardi</b></td><td>Portiere</td><td>Mantova</td><td><span class="pill b">B</span></td><td class="num">34</td><td class="num">300 mila €</td><td class="num neg">−43,6</td></tr>
+            <tr><td class="pos">3</td><td><b>Stefano Turati</b></td><td>Portiere</td><td>Sassuolo</td><td><span class="pill a">A</span></td><td class="num">25</td><td class="num">3,0 mln €</td><td class="num neg">−39,4</td></tr>
+            <tr><td class="pos">4</td><td><b>Walid Cheddira</b></td><td>Attaccante</td><td>Lecce</td><td><span class="pill a">A</span></td><td class="num">28</td><td class="num">2,5 mln €</td><td class="num neg">−37,3</td></tr>
+            <tr><td class="pos">5</td><td><b>Josep Martínez</b></td><td>Portiere</td><td>Internazionale</td><td><span class="pill a">A</span></td><td class="num">28</td><td class="num">10,0 mln €</td><td class="num neg">−32,6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">I cinque cali più marcati. Nel report la classifica completa dei peggioramenti, con tutti i 586 giocatori classificati.</p>
+      <div class="card chart-card">
+        <img src="img/bottom20_it.png" alt="Grafico dei 20 cali più marcati in Serie A e Serie B" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Come è fatto</div>
+      <h2>Metodo, in breve</h2>
+      <div class="method">
+        <div class="card">
+          <h3>Universo</h3>
+          <p>922 giocatori con almeno 300 minuti nel 2025/26: 455 di Serie A e 467 di Serie B, 40 club, oltre 4,2 milioni di minuti.</p>
+        </div>
+        <div class="card">
+          <h3>Dati</h3>
+          <p>Parametri Opta/FotMob per ruolo su quattro stagioni (2022/23–2025/26); valori di mercato ed età da Transfermarkt.</p>
+        </div>
+        <div class="card">
+          <h3>Percentili</h3>
+          <p>Calcolati per ruolo e per stagione dentro la propria lega; composite a pesi di ruolo, metriche mancanti rinormalizzate con copertura minima del 50%.</p>
+        </div>
+        <div class="card">
+          <h3>Miglioramento (Δ)</h3>
+          <p>Media delle ultime due stagioni valide meno la media delle prime due; servono almeno due stagioni con 450+ minuti. 586 giocatori classificati, gli altri 336 in appendice senza Δ.</p>
+        </div>
+        <div class="card">
+          <h3>Niente prezzo né fama</h3>
+          <p>Valore di mercato ed età sono contesto, non punteggio. La verifica su pool unico Serie A+B conferma il podio: Yeboah, Ghedjemis, Stanković.</p>
+        </div>
+        <div class="card">
+          <h3>Limiti</h3>
+          <p>FotMob copre solo le partite con dati listati: un dato mancante non è uno zero. Il percentile misura la posizione, non il talento assoluto.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Nel report</div>
+      <h2>Cosa c'è dentro</h2>
+      <ul class="bullets">
+        <li>I parametri di ruolo per portieri, difensori, centrocampisti e attaccanti, con pesi e soglie.</li>
+        <li>La classifica generale del miglioramento e le quattro classifiche di ruolo complete.</li>
+        <li>I 20 cali più marcati e la classifica dei peggioramenti.</li>
+        <li>Costo, età, valore di mercato e traiettorie stagione per stagione.</li>
+        <li>La verifica sul pool unico Serie A+B e i limiti del modello.</li>
+        <li>Appendice con tutti i 922 giocatori e glossario.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="eyebrow">Download</div>
+      <h2>Scarica il report</h2>
+      <div class="download">
+        <div class="dl-card">
+          <span class="fmt">PDF · 36 pagine · 2,4 MB</span>
+          <h3>Report completo</h3>
+          <p>Parametri, classifiche di ruolo di tutti i 922 giocatori, grafici, traiettorie e appendice. In italiano.</p>
+          <a class="btn btn-blue" href="../pdfs/2026-12-07_scouting-serie-ab-2026.pdf" download>⬇ Scarica il PDF</a>
+        </div>
+        <div class="dl-card">
+          <span class="fmt">XLSX · 9 fogli · 360 KB</span>
+          <h3>Classifiche Excel</h3>
+          <p>Classifica generale, quattro ruoli, peggioramenti e club, con filtri e scale di colore. In italiano.</p>
+          <a class="btn btn-green" href="../pdfs/2026-12-07_classifiche-scouting-serie-ab-2026.xlsx" download>⬇ Scarica l'Excel</a>
+        </div>
+      </div>
+      <p class="caption">La sintesi in inglese è in questa pagina (pulsante EN in alto); il PDF e l'Excel sono in italiano, come per gli altri report del sito.</p>
+    </section>
+
+  </div>
+
+  <!-- ============================ ENGLISH ============================ -->
+  <div class="lang-block" data-lang="en">
+
+    <section>
+      <div class="kpis">
+        <div class="kpi"><b>922</b><span>players analysed</span></div>
+        <div class="kpi"><b>40</b><span>clubs represented</span></div>
+        <div class="kpi"><b>586</b><span>ranked by Δ</span></div>
+        <div class="kpi"><b>4</b><span>seasons (22/23–25/26)</span></div>
+      </div>
+    </section>
+
+    <section id="sintesi-en">
+      <div class="eyebrow">The result</div>
+      <h2>In short</h2>
+      <p class="lead">The player who improved the most, measured <b>only</b> on role-normalised scouting parameters, is <b>John Yeboah</b>: a 26-year-old forward at Venezia in Serie B. In 2024/25, in Serie A, his percentile composite was 38.1; in 2025/26 it rose to 88.2, a gain of <b>+50.1 percentile points</b> against the forwards in his own league. He is no isolated case: the top 20 includes 10 Serie B players and the median market value of the top 20 is €5.5m.</p>
+      <p>Price and reputation play no part in the ranking: market value and age only show <i>how much</i> that improvement costs and <i>when</i> it arrived. Serie B clubs are not penalised, because every player is compared with role peers in his own league; to rule out a “change of division” effect, the ranking is also checked on a second scale that pools Serie A and Serie B.</p>
+
+      <div class="callout"><b>All four role winners come from Serie B; three of them play for Venezia.</b> Yeboah (forwards), Doumbia (midfielders) and Stanković (goalkeepers) are all based in Venice, Wiśniewski (defenders) in La Spezia.</div>
+
+      <h3>Four things to know</h3>
+      <ul class="bullets">
+        <li><b>Improvement does not follow reputation.</b> Ten of the top 20 play in Serie B; in the top 50 there are 28. The No. 1 plays in Serie B.</li>
+        <li><b>It is about substance, not age.</b> The median age of the top 20 is 26: breakout twenty-somethings (Esposito, Yıldız, Berti) sit alongside players in their prime (Joronen 33, Pedro 39).</li>
+        <li><b>Cost does not explain the jump.</b> The median market value of the top 20 is €5.5m against €2.2m for the whole universe: players improve on a shoestring too. Yıldız (€75m) is the exception, not the rule.</li>
+        <li><b>The model does not hide declines.</b> 115 players lose more than 10 percentile points and 26 more than 20: the decline ranking is in the report.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="eyebrow">The ranking</div>
+      <h2>The top 10</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Player</th><th>Role</th><th>Club</th><th>League</th><th class="num">Age</th><th class="num">Value</th><th class="num">Δ percentile</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="pos">1</td><td><b>John Yeboah</b></td><td>Forward</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">26</td><td class="num">€5.5m</td><td class="num delta">+50.1</td></tr>
+            <tr><td class="pos">2</td><td><b>Farès Ghedjemis</b></td><td>Forward</td><td>Frosinone</td><td><span class="pill b">B</span></td><td class="num">24</td><td class="num">€12.0m</td><td class="num delta">+37.9</td></tr>
+            <tr><td class="pos">3</td><td><b>Filip Stanković</b></td><td>Goalkeeper</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">24</td><td class="num">€8.0m</td><td class="num delta">+36.2</td></tr>
+            <tr><td class="pos">4</td><td><b>Issa Doumbia</b></td><td>Midfielder</td><td>Venezia</td><td><span class="pill b">B</span></td><td class="num">23</td><td class="num">€20.0m</td><td class="num delta">+34.9</td></tr>
+            <tr><td class="pos">5</td><td><b>Jesse Joronen</b></td><td>Goalkeeper</td><td>Palermo</td><td><span class="pill b">B</span></td><td class="num">33</td><td class="num">€0.5m</td><td class="num delta">+33.0</td></tr>
+            <tr><td class="pos">6</td><td><b>Nicolò Zaniolo</b></td><td>Forward</td><td>Udinese</td><td><span class="pill a">A</span></td><td class="num">27</td><td class="num">€15.0m</td><td class="num delta">+30.2</td></tr>
+            <tr><td class="pos">7</td><td><b>Francesco Pio Esposito</b></td><td>Forward</td><td>Internazionale</td><td><span class="pill a">A</span></td><td class="num">21</td><td class="num">€50.0m</td><td class="num delta">+29.2</td></tr>
+            <tr><td class="pos">8</td><td><b>Kenan Yıldız</b></td><td>Forward</td><td>Juventus</td><td><span class="pill a">A</span></td><td class="num">21</td><td class="num">€75.0m</td><td class="num delta">+28.2</td></tr>
+            <tr><td class="pos">9</td><td><b>Przemysław Wiśniewski</b></td><td>Defender</td><td>Spezia</td><td><span class="pill b">B</span></td><td class="num">28</td><td class="num">€2.5m</td><td class="num delta">+27.4</td></tr>
+            <tr><td class="pos">10</td><td><b>Marvin Çuni</b></td><td>Forward</td><td>Bari</td><td><span class="pill b">B</span></td><td class="num">25</td><td class="num">€0.5m</td><td class="num delta">+27.4</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">Δ = change in the percentile composite between the average of the first two and the last two valid seasons. League: A = Serie A, B = Serie B. Market value as of 2026/27.</p>
+      <div class="card chart-card">
+        <img src="img/top20_en.png" alt="Chart of the 20 biggest improvers in Serie A and Serie B" loading="lazy">
+      </div>
+      <p class="caption">The 20 largest improvements across the Serie A + B universe, coloured by role.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">Role by role</div>
+      <h2>The role winners</h2>
+      <div class="role-grid">
+        <div class="role-card fwd">
+          <span class="role-name">Forwards</span>
+          <div class="role-player">John Yeboah</div>
+          <div class="role-meta">Venezia · Serie B · 26 · €5.5m</div>
+          <div class="role-delta">+50.1</div>
+          <div class="role-foot">1st overall · 1st of 223 forwards</div>
+        </div>
+        <div class="role-card mid">
+          <span class="role-name">Midfielders</span>
+          <div class="role-player">Issa Doumbia</div>
+          <div class="role-meta">Venezia · Serie B · 23 · €20.0m</div>
+          <div class="role-delta">+34.9</div>
+          <div class="role-foot">4th overall · 1st of 309 midfielders</div>
+        </div>
+        <div class="role-card gk">
+          <span class="role-name">Goalkeepers</span>
+          <div class="role-player">Filip Stanković</div>
+          <div class="role-meta">Venezia · Serie B · 24 · €8.0m</div>
+          <div class="role-delta">+36.2</div>
+          <div class="role-foot">3rd overall · 1st of 64 goalkeepers</div>
+        </div>
+        <div class="role-card def">
+          <span class="role-name">Defenders</span>
+          <div class="role-player">Przemysław Wiśniewski</div>
+          <div class="role-meta">Spezia · Serie B · 28 · €2.5m</div>
+          <div class="role-delta">+27.4</div>
+          <div class="role-foot">9th overall · 1st of 326 defenders</div>
+        </div>
+      </div>
+      <p class="caption">Improvement is calculated within the role and within the league: every player is compared with his own peers.</p>
+    </section>
+
+    <section>
+      <div class="eyebrow">The other side</div>
+      <h2>The other side of the coin</h2>
+      <p>A percentile is a rank, not an absolute grade: a player who drops has not necessarily got worse, he has been overtaken by his peers. The sharpest declines are goalkeepers at struggling clubs — a role where a few metrics carry a lot of weight and one bad season shows up everywhere. That is why the report looks at the trajectory across several seasons, not a single sample.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>#</th><th>Player</th><th>Role</th><th>Club</th><th>League</th><th class="num">Age</th><th class="num">Value</th><th class="num">Δ percentile</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="pos">1</td><td><b>Marco Bleve</b></td><td>Goalkeeper</td><td>Carrarese</td><td><span class="pill b">B</span></td><td class="num">31</td><td class="num">€0.3m</td><td class="num neg">−45.4</td></tr>
+            <tr><td class="pos">2</td><td><b>Francesco Bardi</b></td><td>Goalkeeper</td><td>Mantova</td><td><span class="pill b">B</span></td><td class="num">34</td><td class="num">€0.3m</td><td class="num neg">−43.6</td></tr>
+            <tr><td class="pos">3</td><td><b>Stefano Turati</b></td><td>Goalkeeper</td><td>Sassuolo</td><td><span class="pill a">A</span></td><td class="num">25</td><td class="num">€3.0m</td><td class="num neg">−39.4</td></tr>
+            <tr><td class="pos">4</td><td><b>Walid Cheddira</b></td><td>Forward</td><td>Lecce</td><td><span class="pill a">A</span></td><td class="num">28</td><td class="num">€2.5m</td><td class="num neg">−37.3</td></tr>
+            <tr><td class="pos">5</td><td><b>Josep Martínez</b></td><td>Goalkeeper</td><td>Internazionale</td><td><span class="pill a">A</span></td><td class="num">28</td><td class="num">€10.0m</td><td class="num neg">−32.6</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">The five sharpest declines. The report contains the full decline ranking for all 586 ranked players.</p>
+      <div class="card chart-card">
+        <img src="img/bottom20_en.png" alt="Chart of the 20 sharpest declines in Serie A and Serie B" loading="lazy">
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">How it works</div>
+      <h2>Method, in brief</h2>
+      <div class="method">
+        <div class="card">
+          <h3>Universe</h3>
+          <p>922 players with at least 300 minutes in 2025/26: 455 in Serie A and 467 in Serie B, 40 clubs, more than 4.2 million minutes.</p>
+        </div>
+        <div class="card">
+          <h3>Data</h3>
+          <p>Opta/FotMob role parameters across four seasons (2022/23–2025/26); market values and ages from Transfermarkt.</p>
+        </div>
+        <div class="card">
+          <h3>Percentiles</h3>
+          <p>Computed by role and season within each player's own league; role-weighted composite, missing metrics renormalised with a minimum 50% coverage.</p>
+        </div>
+        <div class="card">
+          <h3>Improvement (Δ)</h3>
+          <p>Average of the last two valid seasons minus the average of the first two; at least two seasons with 450+ minutes are required. 586 players are ranked, the other 336 appear in the appendix without Δ.</p>
+        </div>
+        <div class="card">
+          <h3>No price, no reputation</h3>
+          <p>Market value and age are context, not score. The combined Serie A+B check confirms the podium: Yeboah, Ghedjemis, Stanković.</p>
+        </div>
+        <div class="card">
+          <h3>Limits</h3>
+          <p>FotMob covers only matches with listed data: a missing value is not a zero. A percentile measures rank, not absolute talent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="eyebrow">Inside the report</div>
+      <h2>What is in it</h2>
+      <ul class="bullets">
+        <li>Role parameters for goalkeepers, defenders, midfielders and forwards, with weights and thresholds.</li>
+        <li>The overall improvement ranking and the four complete role rankings.</li>
+        <li>The 20 sharpest declines and the full decline ranking.</li>
+        <li>Cost, age, market value and season-by-season trajectories.</li>
+        <li>The combined Serie A+B check and the model's limitations.</li>
+        <li>Appendix with all 922 players and a glossary.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="eyebrow">Download</div>
+      <h2>Get the report</h2>
+      <div class="download">
+        <div class="dl-card">
+          <span class="fmt">PDF · 36 pages · 2.4 MB</span>
+          <h3>Full report</h3>
+          <p>Parameters, role rankings for all 922 players, charts, trajectories and appendix. In Italian.</p>
+          <a class="btn btn-blue" href="../pdfs/2026-12-07_scouting-serie-ab-2026.pdf" download>⬇ Download the PDF</a>
+        </div>
+        <div class="dl-card">
+          <span class="fmt">XLSX · 9 sheets · 360 KB</span>
+          <h3>Excel rankings</h3>
+          <p>Overall ranking, four roles, declines and clubs, with filters and colour scales. In Italian.</p>
+          <a class="btn btn-green" href="../pdfs/2026-12-07_classifiche-scouting-serie-ab-2026.xlsx" download>⬇ Download the Excel</a>
+        </div>
+      </div>
+      <p class="caption">The English summary is on this page (EN button at the top); the PDF and Excel are in Italian, as with the other reports on the site.</p>
+    </section>
+
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><b>⚡ Shocknomics</b> · Sport analytics · <a href="../">Tutti i report / All reports</a></div>
+      <div class="small">Dati / Data: FotMob · Opta · Transfermarkt — 07.12.2026</div>
+    </div>
+    <p class="fine" lang="it">Analisi informativa basata su dati pubblici. Non è consulenza finanziaria né un giudizio definitivo sui giocatori: i percentili misurano la posizione rispetto ai pari, non il valore assoluto.</p>
+    <p class="fine" lang="en">Information analysis based on public data. It is not financial advice or a definitive judgement on players: percentiles measure rank against peers, not absolute value.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var TITLES = {
+    it: "Scouting Serie A + B 2026 — Chi è cresciuto davvero | Shocknomics",
+    en: "Serie A + B Scouting 2026 — Who really improved | Shocknomics"
+  };
+  var DESCS = {
+    it: "922 giocatori, 4 stagioni, percentili per ruolo: la classifica del miglioramento in Serie A e Serie B. John Yeboah primo a +50,1. Sintesi in italiano e inglese, PDF e Excel.",
+    en: "922 players, 4 seasons, role percentiles: the improvement ranking across Serie A and Serie B. John Yeboah first at +50.1. English summary, PDF and Excel."
+  };
+  function setLang(l){
+    if(!TITLES[l]) l = "it";
+    document.documentElement.lang = l;
+    document.title = TITLES[l];
+    var md = document.querySelector('meta[name="description"]');
+    if(md) md.setAttribute("content", DESCS[l]);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if(ogt) ogt.setAttribute("content", TITLES[l]);
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if(ogd) ogd.setAttribute("content", DESCS[l]);
+    document.querySelectorAll(".lang-block").forEach(function(el){
+      el.classList.toggle("active", el.dataset.lang === l);
+    });
+    document.querySelectorAll(".lang-btn").forEach(function(el){
+      el.classList.toggle("active", el.dataset.lang === l);
+      el.setAttribute("aria-pressed", el.dataset.lang === l ? "true" : "false");
+    });
+    try { localStorage.setItem("sn_scout_lang", l); } catch(e){}
+  }
+  document.querySelectorAll(".lang-btn").forEach(function(b){
+    b.addEventListener("click", function(){ setLang(b.dataset.lang); });
+  });
+  var saved = null;
+  try { saved = localStorage.getItem("sn_scout_lang"); } catch(e){}
+  setLang(saved || "it");
+})();
+</script>
+</body>
+</html>
